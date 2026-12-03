@@ -1,6 +1,7 @@
 # acgn-chronicle
 
 Repository: https://github.com/L01nki1/acgn-chronicle
+Live demo (course-code protected): https://acgn-chronicle.rkd.icu
 
 `acgn-chronicle` — Python package `acgn_rag`, distribution `acgn-rag` — is a CS5481 Data
 Engineering Topic 5 project: an ACGN cross-time archive QA system built on RAG, where every claim
